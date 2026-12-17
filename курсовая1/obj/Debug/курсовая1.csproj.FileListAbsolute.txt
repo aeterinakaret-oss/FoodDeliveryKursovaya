@@ -1,0 +1,98 @@
+C:\Users\Katerina\Desktop\232\курсовая1\bin\Debug\курсовая1.exe.config
+C:\Users\Katerina\Desktop\232\курсовая1\bin\Debug\курсовая1.exe
+C:\Users\Katerina\Desktop\232\курсовая1\bin\Debug\курсовая1.pdb
+C:\Users\Katerina\Desktop\232\курсовая1\bin\Debug\MaterialDesignColors.dll
+C:\Users\Katerina\Desktop\232\курсовая1\bin\Debug\MaterialDesignThemes.Wpf.dll
+C:\Users\Katerina\Desktop\232\курсовая1\bin\Debug\Microsoft.Xaml.Behaviors.dll
+C:\Users\Katerina\Desktop\232\курсовая1\bin\Debug\System.Data.SQLite.dll
+C:\Users\Katerina\Desktop\232\курсовая1\bin\Debug\MaterialDesignThemes.Wpf.xml
+C:\Users\Katerina\Desktop\232\курсовая1\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+C:\Users\Katerina\Desktop\232\курсовая1\bin\Debug\Microsoft.Xaml.Behaviors.xml
+C:\Users\Katerina\Desktop\232\курсовая1\bin\Debug\System.Data.SQLite.xml
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\курсовая1.csproj.AssemblyReference.cache
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\AdminWindow.baml
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\EditOrderItemsWindow.baml
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\LoginWindow.baml
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\ProfileWindow.baml
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\MainWindow.baml
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\App.baml
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\AdminWindow.g.cs
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\EditOrderItemsWindow.g.cs
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\LoginWindow.g.cs
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\ProfileWindow.g.cs
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\MainWindow.g.cs
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\App.g.cs
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\курсовая1_MarkupCompile.cache
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\курсовая1.g.resources
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\курсовая1.Properties.Resources.resources
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\курсовая1.csproj.GenerateResource.cache
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\курсовая1.csproj.CoreCompileInputs.cache
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\курсовая1.csproj.Up2Date
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\курсовая1.exe
+C:\Users\Katerina\Desktop\232\курсовая1\obj\Debug\курсовая1.pdb
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\bin\Debug\курсовая1.exe.config
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\bin\Debug\курсовая1.exe
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\bin\Debug\курсовая1.pdb
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\bin\Debug\MaterialDesignColors.dll
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\bin\Debug\MaterialDesignThemes.Wpf.dll
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\bin\Debug\Microsoft.Xaml.Behaviors.dll
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\bin\Debug\System.Data.SQLite.dll
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\bin\Debug\MaterialDesignThemes.Wpf.xml
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\bin\Debug\Microsoft.Xaml.Behaviors.xml
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\bin\Debug\System.Data.SQLite.xml
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\курсовая1.csproj.AssemblyReference.cache
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\курсовая1.exe.config
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\AdminWindow.baml
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\EditOrderItemsWindow.baml
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\LoginWindow.baml
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\ProfileWindow.baml
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\MainWindow.baml
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\App.baml
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\AdminWindow.g.cs
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\EditOrderItemsWindow.g.cs
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\LoginWindow.g.cs
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\ProfileWindow.g.cs
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\MainWindow.g.cs
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\App.g.cs
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\курсовая1_MarkupCompile.cache
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\курсовая1.g.resources
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\курсовая1.Properties.Resources.resources
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\курсовая1.csproj.GenerateResource.cache
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\курсовая1.csproj.CoreCompileInputs.cache
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\курсовая1.csproj.Up2Date
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\курсовая1.exe
+C:\Users\Katerina\Desktop\курсовая последний файл\курсовая1\obj\Debug\курсовая1.pdb
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\bin\Debug\курсовая1.exe.config
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\bin\Debug\курсовая1.exe
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\bin\Debug\курсовая1.pdb
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\bin\Debug\MaterialDesignColors.dll
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\bin\Debug\MaterialDesignThemes.Wpf.dll
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\bin\Debug\Microsoft.Xaml.Behaviors.dll
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\bin\Debug\System.Data.SQLite.dll
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\bin\Debug\MaterialDesignThemes.Wpf.xml
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\bin\Debug\Microsoft.Xaml.Behaviors.xml
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\bin\Debug\System.Data.SQLite.xml
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\курсовая1.csproj.AssemblyReference.cache
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\курсовая1.exe.config
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\AdminWindow.baml
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\EditOrderItemsWindow.baml
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\LoginWindow.baml
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\ProfileWindow.baml
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\MainWindow.baml
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\App.baml
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\AdminWindow.g.cs
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\EditOrderItemsWindow.g.cs
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\LoginWindow.g.cs
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\ProfileWindow.g.cs
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\MainWindow.g.cs
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\App.g.cs
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\курсовая1_MarkupCompile.cache
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\курсовая1.g.resources
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\курсовая1.Properties.Resources.resources
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\курсовая1.csproj.GenerateResource.cache
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\курсовая1.csproj.CoreCompileInputs.cache
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\курсовая1.csproj.Up2Date
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\курсовая1.exe
+C:\Users\Katerina\Desktop\курсоваяя\курсовая1\obj\Debug\курсовая1.pdb
